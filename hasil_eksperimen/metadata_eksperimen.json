@@ -1,0 +1,32 @@
+{
+  "nomor_kelompok": 2,
+  "anggota": [
+    [
+      "Maydian Ratu Valencia",
+      "25031554121"
+    ],
+    [
+      "Faris Riky Pratama",
+      "25031554176"
+    ],
+    [
+      "Dalilah Putri Rahma",
+      "25031554239"
+    ]
+  ],
+  "konfigurasi": {
+    "seed": 2009,
+    "n_entri": 2000,
+    "ukuran_batch": 512,
+    "algoritma_ttd": "ed25519",
+    "n_ukur_verifikasi": [
+      1000,
+      10000
+    ],
+    "mode_uji_cepat": false
+  },
+  "konfigurasi_id": "810a404f",
+  "jumlah_entri": 2000,
+  "jumlah_checkpoint": 4,
+  "algoritma_tanda_tangan": "ed25519"
+}

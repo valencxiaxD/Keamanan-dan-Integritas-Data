@@ -1,0 +1,30 @@
+[
+  {
+    "batch": 0,
+    "jumlah": 512,
+    "root": "60ad3a8bdaa643e5cb61f796a1989aacf16fba92f5a20f65a23ea6f1de69bb1c",
+    "waktu": "2026-01-01T05:15:07",
+    "ttd": "e625b7cd429fc6098e688857248a9fa3cb726b2de4742f6dfab055ffcecb21c89902d797aad40e3e9254e2b91babaeb24e45e46978c3f9402efa44a3c8992504"
+  },
+  {
+    "batch": 1,
+    "jumlah": 512,
+    "root": "1cc64af8f0886d5ca0f1b83f03585471db87a78ea592fca75ff353158c400aa3",
+    "waktu": "2026-01-01T10:30:51",
+    "ttd": "66bb17ee050336d335f4a68ff654772a1743d878016ff294e0638e5ae2bd2e990c7a8f63e1025846549ce44e1ba1e0c1624e9496f8394883a3f055a59920ca09"
+  },
+  {
+    "batch": 2,
+    "jumlah": 512,
+    "root": "bef5ef5f4aa926ceac88623325d49f6da06f35d58bfe67cae179897b9bde230f",
+    "waktu": "2026-01-01T15:46:35",
+    "ttd": "245a06a1dd83a605be2cb850884ba1bd013b65b074e4fbb08944bd1574f6cfac7c6bff6371842fb3b9b9c0ae2bbba1ab4393ccbd8451006278546e5da8f88003"
+  },
+  {
+    "batch": 3,
+    "jumlah": 464,
+    "root": "b5e3dbb58173a7d9ecf59b8be76079cc33686049f5c18f2eacc7c5f54b1e97c8",
+    "waktu": "2026-01-01T20:32:43",
+    "ttd": "f53729795fe12a835ca2e639c126b33d8f0a8c8ee838185aa2d667fc88923d0fab65a6e47ccd895c1ba4f7fbb6e281a932f8e9c378b12eb37163b028fa41cb00"
+  }
+]

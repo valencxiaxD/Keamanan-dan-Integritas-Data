@@ -1,0 +1,8 @@
+serangan,V-hash,V-hmac,V-ttd
+A1 ubah nilai,terdeteksi,terdeteksi,terdeteksi
+A2 hapus,terdeteksi,terdeteksi,terdeteksi
+A3 sisip,terdeteksi,terdeteksi,terdeteksi
+A4 tukar,terdeteksi,terdeteksi,terdeteksi
+A5 recompute tanpa kunci,LOLOS,terdeteksi,terdeteksi
+A6 recompute + kunci HMAC,LOLOS,LOLOS,terdeteksi
+A7 truncation,LOLOS,LOLOS,terdeteksi

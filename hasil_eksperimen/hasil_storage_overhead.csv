@@ -1,0 +1,5 @@
+komponen,byte_total,byte_per_entri
+hash rantai,64000,32.0
+prev_hash,64000,32.0
+HMAC,64000,32.0
+tanda tangan checkpoint,256,0.128

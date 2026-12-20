@@ -1,0 +1,5 @@
+serangan,indeks_sasaran,posisi_dilaporkan,tepat (±1)
+A1 ubah nilai,1000,[1000],True
+A2 hapus,1000,[1000],True
+A3 sisip,1000,"[1000, 1001]",True
+A4 tukar,1000,"[1000, 1001, 1002]",True
